@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wetter">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#46546A">
+<title>Wetter Stuttgart</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+/* =====================================================================
+   DESIGN TOKENS — edit colors, font sizes and spacing here
+   ===================================================================== */
+:root {
+  /* Typography */
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fs-hero: 96px;   /* current temperature */
+  --fs-xl: 30px;     /* city name */
+  --fs-lg: 22px;     /* condition text */
+  --fs-val: 20px;    /* stat values */
+  --fs-md: 16px;     /* body text */
+  --fs-sm: 14px;     /* secondary text */
+  --fs-xs: 12px;     /* captions, panel titles */
+
+  /* Panels (frosted glass) */
+  --panel-radius: 20px;
+  --panel-pad: 14px;     /* inner padding of a panel */
+  --panel-gap: 12px;     /* vertical space between panels */
+  --panel-blur: 4px;       /* frosting behind panels (0 = clear glass) */
+  --panel-alpha: .14;      /* tint of panels in dark scenes (0 = clear, 1 = solid) */
+  --panel-alpha-light: .16; /* tint of panels in light scenes (fog, snow by day) */
+  --page-pad: 16px;      /* left/right page margin */
+  --page-max: 560px;     /* max content width on large screens */
+  --radar-height: 300px;
+  --hour-width: 58px;
+  --tap: 44px;           /* minimum touch target */
+
+  /* Status colors (air quality, pollen) */
+  --c-good: #3ccf8e;
+  --c-fair: #a3d14a;
+  --c-moderate: #f2c641;
+  --c-poor: #f28b3c;
+  --c-very-poor: #ec4b4b;
+  --c-extreme: #b45cd6;
+}
+
+/* =====================================================================
+   LOOKS — one block per weather scene (set by JS on <body data-look>)
+   Dark looks use light text; "nebel" and "schnee-tag" use dark text.
+   ===================================================================== */
+body {
+  /* defaults = "wolken" */
+  --bg: linear-gradient(180deg, #46546A 0%, #56657B 50%, #66758B 100%);
+  --theme: #46546A;
+  --ink: #ffffff;
+  --ink-2: rgba(255, 255, 255, .9);
+  --panel-rgb: 14, 22, 34;
+  --panel: rgba(var(--panel-rgb), var(--panel-alpha));
+  --panel-border: rgba(255, 255, 255, .3);
+  --panel-hi: rgba(255, 255, 255, .16);
+  --divider: rgba(255, 255, 255, .16);
+  --tile: rgba(255, 255, 255, .08);
+  --sel: rgba(255, 255, 255, .12);
+  --dot-empty: rgba(255, 255, 255, .18);
+  --c-none: rgba(255, 255, 255, .3);
+  --vignette: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0) 58%, rgba(0, 0, 0, .32) 100%);
+  --shadow: 0 1px 10px rgba(0, 0, 0, .35);
+  --btn: rgba(14, 22, 34, .35);
+  --c-max: #FFB25E;      /* daily high line */
+  --c-min: #A8DBFF;      /* daily low line */
+  --c-ring: rgba(20, 30, 44, .95);
+  --band: rgba(255, 255, 255, .08);
+  --lights: 0;           /* city lights behind the rain */
+  --tree: #566474;       /* tree silhouettes in snow */
+  /* icon colors (light icons on dark panels) */
+  --ic-sun: #FFC83D; --ic-moon: #F3E3A6; --ic-cloud: #F2F6FB; --ic-cloud-back: #AEBBCB;
+  --ic-cloud-hi: #E3E9F1; --ic-cloud-dark: #9AA6B6; --ic-rain: #5BB8FF; --ic-snow: #FFFFFF;
+  --ic-fog: #E6ECF2; --ic-bolt: #FFD23F; --ic-drop: #7FD3FF;
+}
+body[data-look="sonne"] {
+  --bg: linear-gradient(180deg, #24609F 0%, #3069AA 50%, #3B76B4 100%);
+  --theme: #24609F;
+  --panel-rgb: 10, 28, 52; --panel-border: rgba(255, 255, 255, .3); --panel-hi: rgba(255, 255, 255, .18);
+  --vignette: radial-gradient(ellipse at 50% 45%, rgba(0, 20, 40, 0) 60%, rgba(0, 20, 40, .3) 100%);
+  --shadow: 0 1px 10px rgba(0, 20, 50, .35); --btn: rgba(10, 28, 52, .35);
+  --c-min: #9AD6FF; --c-ring: rgba(16, 40, 70, .95);
+}
+body[data-look="nacht"] {
+  --bg: linear-gradient(180deg, #0A1124 0%, #131E36 55%, #1C2944 100%);
+  --theme: #0A1124;
+  --ink-2: rgba(255, 255, 255, .88);
+  --panel-rgb: 6, 10, 22; --panel-border: rgba(255, 255, 255, .3); --panel-hi: rgba(255, 255, 255, .1); --divider: rgba(255, 255, 255, .14);
+  --vignette: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .45) 100%);
+  --shadow: 0 1px 10px rgba(0, 0, 0, .5); --btn: rgba(6, 10, 22, .4);
+  --c-max: #FF9F55; --c-min: #7CC4FF; --c-ring: rgba(10, 14, 26, .95); --band: rgba(255, 255, 255, .07);
+  --lights: 1;
+}
+body[data-look="regen-tag"] {
+  --bg: linear-gradient(180deg, #2C3644 0%, #3B4757 50%, #4B5868 100%);
+  --theme: #2C3644;
+  --panel-rgb: 10, 14, 20; --panel-border: rgba(255, 255, 255, .3); --panel-hi: rgba(255, 255, 255, .12); --divider: rgba(255, 255, 255, .14);
+  --vignette: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .4) 100%);
+  --shadow: 0 1px 10px rgba(0, 0, 0, .5); --btn: rgba(10, 14, 20, .4);
+  --c-max: #FF9F55; --c-min: #8CCBFF; --c-ring: rgba(14, 18, 26, .95); --band: rgba(255, 255, 255, .07);
+  --lights: .35;
+}
+body[data-look="regen-nacht"] {
+  --bg: linear-gradient(180deg, #121821 0%, #1C2531 50%, #27323F 100%);
+  --theme: #121821;
+  --ink-2: rgba(255, 255, 255, .88);
+  --panel-rgb: 8, 12, 18; --panel-border: rgba(255, 255, 255, .3); --panel-hi: rgba(255, 255, 255, .1); --divider: rgba(255, 255, 255, .14);
+  --vignette: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .45) 100%);
+  --shadow: 0 1px 10px rgba(0, 0, 0, .5); --btn: rgba(8, 12, 18, .4);
+  --c-max: #FF9F55; --c-min: #7CC4FF; --c-ring: rgba(12, 16, 22, .95); --band: rgba(255, 255, 255, .07);
+  --lights: 1;
+}
+body[data-look="schnee-nacht"] {
+  --bg: linear-gradient(180deg, #1A2233 0%, #283246 50%, #364158 100%);
+  --theme: #1A2233;
+  --panel-rgb: 8, 12, 22; --panel-border: rgba(255, 255, 255, .3); --panel-hi: rgba(255, 255, 255, .12); --divider: rgba(255, 255, 255, .14);
+  --vignette: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .4) 100%);
+  --shadow: 0 1px 10px rgba(0, 0, 0, .5); --btn: rgba(8, 12, 22, .4);
+  --c-max: #FF9F55; --c-min: #8CCBFF; --c-ring: rgba(14, 20, 32, .95); --band: rgba(255, 255, 255, .07);
+  --tree: #0E1420;
+}
+/* light looks: dark text on pale glass */
+body[data-look="schnee-tag"],
+body[data-look="nebel"] {
+  --ink: #142033;
+  --ink-2: rgba(20, 32, 51, .9);
+  --panel: rgba(255, 255, 255, var(--panel-alpha-light)); --panel-border: rgba(255, 255, 255, .75); --panel-hi: rgba(255, 255, 255, .7);
+  --divider: rgba(20, 32, 51, .14);
+  --tile: rgba(20, 32, 51, .05);
+  --sel: rgba(20, 32, 51, .07);
+  --dot-empty: rgba(20, 32, 51, .14);
+  --c-none: rgba(20, 32, 51, .22);
+  --vignette: radial-gradient(ellipse at 50% 45%, rgba(255, 255, 255, 0) 55%, rgba(255, 255, 255, .35) 100%);
+  --shadow: 0 1px 8px rgba(255, 255, 255, .5);
+  --btn: rgba(255, 255, 255, .5);
+  --c-max: #C0561C; --c-min: #2F6DB0; --c-ring: rgba(238, 242, 247, .95); --band: rgba(20, 32, 51, .06);
+  --ic-sun: #E39A0E; --ic-moon: #8C7A3C; --ic-cloud: #7F8EA3; --ic-cloud-back: #5E6B7E;
+  --ic-cloud-hi: #7F8EA3; --ic-cloud-dark: #5E6B7E; --ic-rain: #2F6DB0; --ic-snow: #3F6FB0;
+  --ic-fog: #6E7B8C; --ic-bolt: #D99A00; --ic-drop: #2F6DB0;
+}
+body[data-look="schnee-tag"] { --bg: linear-gradient(180deg, #7F8DA0 0%, #B1BCCA 50%, #D8DFE7 100%); --theme: #7F8DA0; --tree: #8492A4; }
+body[data-look="nebel"] { --bg: linear-gradient(180deg, #7E8894 0%, #A3ACB6 50%, #C3C9D0 100%); --theme: #7E8894; }
+
+/* =====================================================================
+   BASE
+   ===================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-family: var(--font);
+  font-size: var(--fs-md);
+  line-height: 1.35;
+  color: var(--ink);
+  background: #1A2233;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; touch-action: manipulation; }
+a { color: var(--ink-2); }
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* =====================================================================
+   SCENE — the view through the window (fixed behind the content)
+   ===================================================================== */
+.scene { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: var(--bg); }
+.scene > * { position: absolute; display: none; pointer-events: none; }
+.scene svg { left: 0; top: 0; width: 100%; height: 100%; }
+.scene .vignette { display: block; inset: 0; background: var(--vignette); }
+
+/* which layer shows in which look */
+[data-look="sonne"] .on-sonne,
+[data-look="nacht"] .on-nacht,
+[data-look="wolken"] .on-wolken,
+[data-look="nebel"] .on-nebel,
+[data-look="regen-tag"] .on-regen,
+[data-look="regen-nacht"] .on-regen,
+[data-look="schnee-tag"] .on-schnee,
+[data-look="schnee-nacht"] .on-schnee { display: block; }
+
+.sun-glow {
+  right: -110px; top: -120px; width: 360px; height: 360px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 248, 225, .75) 0%, rgba(255, 231, 168, .45) 25%, rgba(255, 210, 122, 0) 70%);
+  animation: glow 9s ease-in-out infinite alternate;
+}
+.moon-glow {
+  right: -40px; top: -30px; width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(246, 238, 210, .85) 0%, rgba(246, 238, 210, .25) 22%, rgba(246, 238, 210, 0) 65%);
+}
+@keyframes glow { from { transform: scale(1); } to { transform: scale(1.08); } }
+.glare { animation: glare 10s ease-in-out infinite alternate; }
+@keyframes glare { from { opacity: .7; } to { opacity: 1; } }
+
+/* falling snow outside (blurred, behind the glass) */
+.snowfall {
+  left: 0; right: 0;
+  background-repeat: repeat;
+  will-change: transform;
+}
+.snowfall.near {
+  top: -300px; height: calc(100% + 300px);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='300'%3E%3Cg fill='white' fill-opacity='.85'%3E%3Ccircle cx='12' cy='20' r='3'/%3E%3Ccircle cx='70' cy='60' r='4.2'/%3E%3Ccircle cx='118' cy='40' r='2.6'/%3E%3Ccircle cx='36' cy='130' r='3.4'/%3E%3Ccircle cx='96' cy='170' r='2.4'/%3E%3Ccircle cx='140' cy='220' r='3.8'/%3E%3Ccircle cx='58' cy='252' r='2.8'/%3E%3C/g%3E%3C/svg%3E");
+  filter: blur(1.6px);
+  animation: fall-near 18s linear infinite;
+}
+.snowfall.far {
+  top: -420px; height: calc(100% + 420px);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='210' height='420'%3E%3Cg fill='white' fill-opacity='.7'%3E%3Ccircle cx='30' cy='40' r='5'/%3E%3Ccircle cx='150' cy='120' r='6'/%3E%3Ccircle cx='90' cy='260' r='4.5'/%3E%3Ccircle cx='190' cy='330' r='5.5'/%3E%3C/g%3E%3C/svg%3E");
+  filter: blur(3.5px);
+  animation: fall-far 13s linear infinite;
+}
+@keyframes fall-near { from { transform: translateY(0); } to { transform: translateY(300px); } }
+@keyframes fall-far { from { transform: translateY(0); } to { transform: translateY(420px); } }
+
+/* drops sliding down the pane */
+.slide { width: 26px; height: 30px; }
+.slide .trail {
+  position: absolute; left: 11.5px; top: 12px; width: 3px; border-radius: 2px;
+  background: linear-gradient(rgba(255, 255, 255, .02), rgba(255, 255, 255, .2));
+  transform-origin: top; transform: scaleY(0);
+}
+.slide svg { position: absolute; left: 0; top: 0; width: 26px; height: 30px; }
+.slide.s1 { left: 15%; top: 14%; }
+.slide.s1 .trail { height: 260px; animation: trail1 7s infinite; }
+.slide.s1 svg { animation: slide1 7s infinite; }
+.slide.s2 { left: 50%; top: 35%; }
+.slide.s2 .trail { height: 220px; animation: trail2 9s infinite; }
+.slide.s2 svg { animation: slide2 9s infinite; }
+.slide.s3 { left: 82%; top: 24%; }
+.slide.s3 .trail { height: 300px; animation: trail3 8s infinite; }
+.slide.s3 svg { animation: slide3 8s infinite; }
+@keyframes slide1 { 0%, 40% { transform: translateY(0); opacity: 1; animation-timing-function: cubic-bezier(.5, 0, .7, 1); } 75%, 90% { transform: translateY(260px); opacity: 1; } 100% { transform: translateY(260px); opacity: 0; } }
+@keyframes trail1 { 0%, 40% { transform: scaleY(0); opacity: 1; animation-timing-function: cubic-bezier(.5, 0, .7, 1); } 75%, 90% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+@keyframes slide2 { 0%, 55% { transform: translateY(0); opacity: 1; animation-timing-function: cubic-bezier(.5, 0, .7, 1); } 85%, 95% { transform: translateY(220px); opacity: 1; } 100% { transform: translateY(220px); opacity: 0; } }
+@keyframes trail2 { 0%, 55% { transform: scaleY(0); opacity: 1; animation-timing-function: cubic-bezier(.5, 0, .7, 1); } 85%, 95% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+@keyframes slide3 { 0%, 25% { transform: translateY(0); opacity: 1; animation-timing-function: cubic-bezier(.5, 0, .7, 1); } 60%, 90% { transform: translateY(300px); opacity: 1; } 100% { transform: translateY(300px); opacity: 0; } }
+@keyframes trail3 { 0%, 25% { transform: scaleY(0); opacity: 1; animation-timing-function: cubic-bezier(.5, 0, .7, 1); } 60%, 90% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+
+/* =====================================================================
+   PAGE
+   ===================================================================== */
+.app {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding:
+    calc(env(safe-area-inset-top) + 10px)
+    calc(env(safe-area-inset-right) + var(--page-pad))
+    calc(env(safe-area-inset-bottom) + 24px)
+    calc(env(safe-area-inset-left) + var(--page-pad));
+  display: flex;
+  flex-direction: column;
+  gap: var(--panel-gap);
+}
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0 0; text-shadow: var(--shadow); }
+.city { margin: 0; font-size: var(--fs-xl); line-height: 36px; font-weight: 600; letter-spacing: -.01em; }
+.city.is-long { font-size: 24px; }
+.city-pick { position: relative; display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); max-width: 100%; }
+.city-chevron { width: 20px; height: 20px; flex: none; opacity: .85; }
+.city-select {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  opacity: 0; border: 0; margin: 0; cursor: pointer;
+  font-size: 16px; /* >= 16px keeps iOS from zooming in */
+  -webkit-appearance: none; appearance: none;
+}
+.city-pick:focus-within { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 10px; }
+/* labels of the simplified map (used when the page is not opened via http/https) */
+.leaflet-tooltip.map-label {
+  background: none; border: 0; box-shadow: none; padding: 0;
+  color: rgba(255, 255, 255, .85); font: 600 11px/1.2 var(--font);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .9);
+}
+.leaflet-tooltip.map-label::before { display: none; }
+.datetime { margin: 2px 0 0; font-size: var(--fs-sm); line-height: 18px; font-weight: 500; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.icon-btn {
+  flex: none; width: var(--tap); height: var(--tap);
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--panel-border);
+  background: var(--btn);
+  color: var(--ink);
+  -webkit-backdrop-filter: blur(var(--panel-blur));
+  backdrop-filter: blur(var(--panel-blur));
+  cursor: pointer;
+}
+.icon-btn svg { width: 20px; height: 20px; }
+.icon-btn:active { transform: scale(.94); }
+.is-loading .icon-btn svg { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.hero { margin: 2px 0 2px; text-shadow: var(--shadow); }
+.hero-temp { font-size: var(--fs-hero); line-height: 1; font-weight: 200; letter-spacing: -.04em; }
+.hero-desc { margin: 0; font-size: var(--fs-lg); line-height: 28px; font-weight: 500; }
+
+.panel {
+  position: relative;
+  min-width: 0;
+  border-radius: var(--panel-radius);
+  padding: var(--panel-pad);
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  box-shadow: inset 0 1px 0 var(--panel-hi), 0 8px 24px rgba(0, 0, 0, .12);
+  -webkit-backdrop-filter: blur(var(--panel-blur)) saturate(130%);
+  backdrop-filter: blur(var(--panel-blur)) saturate(130%);
+  text-shadow: var(--shadow);
+  transition: opacity .25s ease;
+}
+.is-loading .panel { opacity: .65; }
+.panel-title {
+  display: flex; align-items: center; gap: 6px;
+  margin: 0 0 10px;
+  font-size: var(--fs-xs); line-height: 16px; font-weight: 600;
+  letter-spacing: .06em; text-transform: uppercase;
+  color: var(--ink-2);
+}
+.panel-title .aside { margin-left: auto; text-transform: none; letter-spacing: 0; font-weight: 500; }
+.section-msg { margin: 0; font-size: var(--fs-sm); color: var(--ink-2); }
+
+/* ---- Current stats ---- */
+.stats { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.stats > div { display: flex; flex-direction: column; justify-content: space-between; gap: 4px; padding: 0 10px; border-left: 1px solid var(--divider); min-width: 0; }
+.stats > div:first-child { padding-left: 0; border-left: 0; }
+.stats > div:last-child { padding-right: 0; }
+.stats dt { font-size: var(--fs-xs); line-height: 16px; color: var(--ink-2); -webkit-hyphens: manual; hyphens: manual; }
+.stats dd { margin: 0; display: flex; align-items: baseline; gap: 4px; font-size: var(--fs-val); line-height: 26px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stats .unit { font-size: var(--fs-xs); line-height: 16px; font-weight: 500; color: var(--ink-2); white-space: nowrap; }
+
+/* ---- Hourly ---- */
+.hourly {
+  list-style: none;
+  display: flex; gap: 4px;
+  margin: 0 calc(var(--panel-pad) * -1);
+  padding: 0 var(--panel-pad);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding: 0 var(--panel-pad);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.hourly::-webkit-scrollbar { display: none; }
+.hour {
+  flex: none; width: var(--hour-width);
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 8px 2px; border-radius: 14px;
+  scroll-snap-align: start;
+  font-variant-numeric: tabular-nums;
+}
+.hour.is-now { background: var(--sel); }
+.hour-time { font-size: 13px; line-height: 18px; font-weight: 600; color: var(--ink-2); }
+.hour.is-now .hour-time { color: var(--ink); }
+.hour .wx-icon { width: 28px; height: 28px; }
+.hour-temp { font-size: var(--fs-md); line-height: 20px; font-weight: 600; }
+.pop { display: inline-flex; align-items: center; gap: 2px; font-size: var(--fs-xs); line-height: 16px; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pop svg { width: 8px; height: 8px; flex: none; }
+
+/* ---- Radar ---- */
+.radar-wrap { position: relative; height: var(--radar-height); border-radius: 14px; overflow: hidden; background: #0b1424; }
+.radar-map { position: absolute; inset: 0; background: #0b1424; }
+.radar-msg {
+  position: absolute; inset: 0; z-index: 500;
+  display: grid; place-items: center; padding: 20px; text-align: center;
+  font-size: var(--fs-sm); color: #fff; background: rgba(11, 20, 36, .85);
+}
+.radar-msg[hidden] { display: none; }
+.radar-controls { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.play-btn {
+  flex: none; width: var(--tap); height: var(--tap);
+  display: grid; place-items: center;
+  border-radius: 50%; border: 1px solid var(--panel-border);
+  background: var(--tile); cursor: pointer;
+}
+.play-btn svg { width: 18px; height: 18px; }
+.play-btn:active { transform: scale(.94); }
+.play-btn:disabled { opacity: .4; }
+.radar-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.radar-time { font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.radar-time .ago { color: var(--ink-2); margin-left: 6px; }
+.radar-ticks { display: flex; gap: 3px; height: 4px; }
+.radar-ticks span { flex: 1; border-radius: 2px; background: var(--dot-empty); }
+.radar-ticks span.past { background: var(--ink-2); opacity: .55; }
+.radar-ticks span.on { background: var(--ink); }
+.leaflet-container { font-family: var(--font); background: #0b1424; }
+.leaflet-control-attribution { background: rgba(11, 20, 36, .7) !important; color: rgba(255, 255, 255, .75) !important; font-size: 10px; border-top-left-radius: 8px; }
+.leaflet-control-attribution a { color: #fff !important; }
+.leaflet-bar { border: 0 !important; box-shadow: none !important; }
+.leaflet-bar a { width: 36px !important; height: 36px !important; line-height: 36px !important; background: rgba(11, 20, 36, .72) !important; color: #fff !important; border-bottom-color: rgba(255, 255, 255, .15) !important; }
+.leaflet-pane.leaflet-radar-pane .leaflet-layer { transition: opacity .25s linear; }
+/* Dark look for the light OpenStreetMap tiles: invert, turn hues back, calm down */
+.osm-dark { filter: invert(1) hue-rotate(180deg) brightness(.8) contrast(.9) saturate(.45); }
+
+/* ---- 7-day chart ---- */
+.legend { display: flex; gap: 14px; margin: -2px 0 8px; font-size: var(--fs-xs); color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.lk { display: inline-block; width: 14px; height: 2px; border-radius: 1px; }
+.lk-max { background: var(--c-max); }
+.lk-min { background: var(--c-min); }
+.week { position: relative; touch-action: pan-y; }
+.week-sel { position: absolute; top: 0; bottom: 0; border-radius: 12px; background: var(--sel); transition: left .2s ease; pointer-events: none; }
+.week-days, .week-pop { position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.week-day {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  min-height: var(--tap); padding: 4px 0 0;
+  border: 0; background: none; cursor: pointer;
+  font-size: 13px; line-height: 18px; font-weight: 600; color: var(--ink-2);
+}
+.week-day.is-sel { color: var(--ink); }
+.week-day:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; border-radius: 10px; }
+.week-day .wx-icon { width: 22px; height: 22px; }
+.week-plot { position: relative; height: 124px; margin-top: 4px; }
+.week-plot svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.w-band { fill: var(--band); }
+.w-line { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.w-line.max { stroke: var(--c-max); }
+.w-line.min { stroke: var(--c-min); }
+.w-dot { stroke: var(--c-ring); stroke-width: 2; }
+.w-dot.max { fill: var(--c-max); }
+.w-dot.min { fill: var(--c-min); }
+.w-val-max { font-family: var(--font); font-size: 13px; font-weight: 600; fill: var(--ink); }
+.w-val-min { font-family: var(--font); font-size: 13px; font-weight: 500; fill: var(--ink-2); }
+.week-pop { padding: 0 0 6px; }
+.week-pop .pop { justify-content: center; }
+.week-detail {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-top: 8px; padding-top: 10px; border-top: 1px solid var(--divider);
+}
+.week-detail[hidden] { display: none; }
+.wd-title { min-width: 0; display: flex; flex-direction: column; }
+.wd-title b { font-size: var(--fs-sm); }
+.wd-title span { font-size: var(--fs-xs); color: var(--ink-2); }
+.wd-vals { display: flex; gap: 12px; flex: none; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.wd-vals span { display: inline-flex; align-items: center; gap: 5px; }
+.wd-vals .pop { font-size: var(--fs-sm); color: var(--ink); }
+
+/* ---- Fine dust ---- */
+.aq-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.status-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; align-self: center; background: var(--c-none); }
+.aq-label { font-size: var(--fs-lg); font-weight: 600; }
+.aq-index { font-size: var(--fs-sm); color: var(--ink-2); }
+.aq-scale { position: relative; display: flex; gap: 2px; height: 6px; margin: 12px 0 14px; }
+.aq-scale span { flex: 1; border-radius: 3px; opacity: .9; }
+.aq-scale span:nth-child(1) { background: var(--c-good); }
+.aq-scale span:nth-child(2) { background: var(--c-fair); }
+.aq-scale span:nth-child(3) { background: var(--c-moderate); }
+.aq-scale span:nth-child(4) { background: var(--c-poor); }
+.aq-scale span:nth-child(5) { background: var(--c-very-poor); }
+.aq-scale span:nth-child(6) { background: var(--c-extreme); }
+.aq-marker { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #fff; border: 3px solid var(--c-ring); }
+.aq-marker[hidden] { display: none; }
+.aq-values { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.aq-values > div { padding: 10px; border-radius: 14px; background: var(--tile); }
+.aq-name { display: block; font-size: var(--fs-xs); color: var(--ink-2); }
+.aq-num { font-size: var(--fs-val); font-weight: 600; }
+.aq-unit { font-size: var(--fs-xs); color: var(--ink-2); margin-left: 3px; }
+.aq-band { display: flex; align-items: center; gap: 6px; margin-top: 2px; font-size: var(--fs-xs); color: var(--ink-2); }
+.aq-band .status-dot { width: 8px; height: 8px; }
+
+/* ---- Pollen ---- */
+.pollen-list { list-style: none; margin: 0; padding: 0; }
+.pollen-list li { display: grid; grid-template-columns: 1fr auto 88px; align-items: center; gap: 12px; min-height: var(--tap); border-bottom: 1px solid var(--divider); }
+.pollen-list li:last-child { border-bottom: 0; }
+.p-name { font-weight: 500; }
+.p-dots { display: flex; gap: 4px; }
+.p-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--dot-empty); }
+.p-level { font-size: var(--fs-sm); color: var(--ink-2); text-align: right; }
+
+/* ---- Footer ---- */
+.footer { padding: 4px 2px 0; font-size: var(--fs-xs); color: var(--ink-2); text-shadow: var(--shadow); }
+.footer p { margin: 0 0 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .slide { display: none !important; }
+}
+</style>
+</head>
+<body data-look="wolken">
+
+<!-- Icon sprite: colors come from the --ic-* variables of the current look -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="g-sun">
+      <path d="M32 5v6M32 53v6M5 32h6M53 32h6M12.9 12.9l4.2 4.2M46.9 46.9l4.2 4.2M12.9 51.1l4.2-4.2M46.9 17.1l4.2-4.2" style="stroke: var(--ic-sun)" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <circle cx="32" cy="32" r="13" style="fill: var(--ic-sun)"/>
+    </g>
+    <g id="g-moon"><path d="M38 8a24 24 0 1 0 18 38A19 19 0 0 1 38 8z" style="fill: var(--ic-moon)"/></g>
+    <g id="g-cloud"><circle cx="21" cy="39" r="10"/><circle cx="33" cy="30" r="13"/><circle cx="45" cy="39" r="10"/><rect x="21" y="35" width="24" height="14"/></g>
+    <g id="g-cloud-hi"><circle cx="21" cy="29" r="9"/><circle cx="32" cy="21" r="12"/><circle cx="43" cy="29" r="9"/><rect x="21" y="25" width="22" height="13"/></g>
+    <radialGradient id="gDropBody" cx="0.45" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="0.82" stop-color="#05080C" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#05080C" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="gTrail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <symbol id="wx-clear-day" viewBox="0 0 64 64"><use href="#g-sun"/></symbol>
+  <symbol id="wx-clear-night" viewBox="0 0 64 64"><use href="#g-moon"/></symbol>
+  <symbol id="wx-partly-day" viewBox="0 0 64 64">
+    <use href="#g-sun" transform="translate(1.6 -0.4) scale(.7)"/>
+    <use href="#g-cloud" style="fill: var(--ic-cloud)" transform="translate(9 10) scale(.92)"/>
+  </symbol>
+  <symbol id="wx-partly-night" viewBox="0 0 64 64">
+    <use href="#g-moon" transform="translate(0 -2) scale(.72)"/>
+    <use href="#g-cloud" style="fill: var(--ic-cloud)" transform="translate(9 10) scale(.92)"/>
+  </symbol>
+  <symbol id="wx-cloudy" viewBox="0 0 64 64">
+    <use href="#g-cloud" style="fill: var(--ic-cloud-back)" transform="translate(14 0) scale(.8)"/>
+    <use href="#g-cloud" style="fill: var(--ic-cloud)" transform="translate(-2 6)"/>
+  </symbol>
+  <symbol id="wx-fog" viewBox="0 0 64 64">
+    <use href="#g-cloud-hi" style="fill: var(--ic-cloud-hi)"/>
+    <path d="M12 46h40M18 53h28M12 60h40" style="stroke: var(--ic-fog)" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="wx-drizzle" viewBox="0 0 64 64">
+    <use href="#g-cloud-hi" style="fill: var(--ic-cloud-hi)"/>
+    <g style="fill: var(--ic-rain)"><circle cx="24" cy="46" r="2.4"/><circle cx="34" cy="46" r="2.4"/><circle cx="44" cy="46" r="2.4"/><circle cx="29" cy="55" r="2.4"/><circle cx="39" cy="55" r="2.4"/></g>
+  </symbol>
+  <symbol id="wx-rain" viewBox="0 0 64 64">
+    <use href="#g-cloud-hi" style="fill: var(--ic-cloud-hi)"/>
+    <path d="M25 44l-4 12M34 44l-4 12M43 44l-4 12" style="stroke: var(--ic-rain)" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="wx-sleet" viewBox="0 0 64 64">
+    <use href="#g-cloud-hi" style="fill: var(--ic-cloud-hi)"/>
+    <path d="M25 44l-4 12M43 44l-4 12" style="stroke: var(--ic-rain)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="32" cy="52" r="3.2" style="fill: var(--ic-snow)"/>
+  </symbol>
+  <symbol id="wx-snow" viewBox="0 0 64 64">
+    <use href="#g-cloud-hi" style="fill: var(--ic-cloud-hi)"/>
+    <g style="fill: var(--ic-snow)"><circle cx="23" cy="47" r="3.2"/><circle cx="41" cy="47" r="3.2"/><circle cx="32" cy="56" r="3.2"/></g>
+  </symbol>
+  <symbol id="wx-thunder" viewBox="0 0 64 64">
+    <use href="#g-cloud-hi" style="fill: var(--ic-cloud-dark)"/>
+    <path d="M35 38l-9 13h7l-4 11 12-15h-7l4-9z" style="fill: var(--ic-bolt)"/>
+  </symbol>
+  <symbol id="ic-drop" viewBox="0 0 16 16"><path d="M8 1.5S3 7.2 3 10.2a5 5 0 0 0 10 0C13 7.2 8 1.5 8 1.5z" style="fill: var(--ic-drop)"/></symbol>
+  <symbol id="ic-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></symbol>
+  <symbol id="ic-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></symbol>
+  <symbol id="d-drop" viewBox="-10 -10 20 20">
+    <ellipse cx="0" cy="0.6" rx="8.6" ry="9.2" fill="url(#gDropBody)"/>
+    <ellipse cx="0" cy="0.6" rx="8.6" ry="9.2" fill="none" stroke="#05080C" stroke-opacity="0.38" stroke-width="1.1"/>
+    <ellipse cx="-3.2" cy="-3.6" rx="2.4" ry="1.6" fill="#FFFFFF" fill-opacity="0.85" transform="rotate(-30 -3.2 -3.6)"/>
+    <path d="M-5 5.4A6.5 6.5 0 0 0 5 5.4" fill="none" stroke="#FFE2B8" stroke-opacity="0.4" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="d-flake" viewBox="-12 -12 24 24">
+    <g fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round">
+      <path d="M-10 0H10M-5 -8.7L5 8.7M-5 8.7L5 -8.7"/>
+      <path d="M7 -2L10 0L7 2M-7 -2L-10 0L-7 2M-2.7 -8.8L-5 -8.7L-4.3 -6.5M2.7 8.8L5 8.7L4.3 6.5M-4.3 6.5L-5 8.7L-2.7 8.8M4.3 -6.5L5 -8.7L2.7 -8.8"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- The view through the window. Layers show per look (see .on-* rules). -->
+<div class="scene" aria-hidden="true">
+  <!-- outside: sun -->
+  <svg class="on-sonne" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <filter id="fsBlur20" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="20"/></filter>
+      <filter id="fsBlur10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+    </defs>
+    <g filter="url(#fsBlur20)" fill="#FFFFFF" fill-opacity="0.35"><ellipse cx="60" cy="150" rx="120" ry="40"/><ellipse cx="160" cy="215" rx="90" ry="26"/></g>
+    <g filter="url(#fsBlur10)">
+      <circle cx="20" cy="770" r="90" fill="#2E5A34"/><circle cx="120" cy="810" r="80" fill="#3B6E40"/><circle cx="230" cy="780" r="100" fill="#2F5F37"/>
+      <circle cx="350" cy="800" r="95" fill="#3E7445"/><circle cx="300" cy="705" r="60" fill="#4A8350"/><circle cx="70" cy="700" r="50" fill="#4A8350"/>
+    </g>
+  </svg>
+  <div class="sun-glow on-sonne"></div>
+
+  <!-- outside: night -->
+  <div class="moon-glow on-nacht"></div>
+  <svg class="on-nacht" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs><filter id="fnBlur2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+    <g filter="url(#fnBlur2)" fill="#FFFFFF" fill-opacity="0.55">
+      <circle cx="40" cy="90" r="1.4"/><circle cx="120" cy="40" r="1.1"/><circle cx="180" cy="130" r="1.6"/><circle cx="250" cy="70" r="1.2"/>
+      <circle cx="90" cy="200" r="1"/><circle cx="220" cy="230" r="1.3"/><circle cx="30" cy="300" r="1.1"/><circle cx="160" cy="320" r="0.9"/>
+    </g>
+  </svg>
+
+  <!-- outside: overcast -->
+  <svg class="on-wolken" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs><filter id="fcBlur22" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+      <filter id="fcBlur10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+    <g filter="url(#fcBlur22)">
+      <ellipse cx="80" cy="120" rx="170" ry="70" fill="#C5CDD7" fill-opacity="0.35"/><ellipse cx="300" cy="230" rx="160" ry="60" fill="#3E4B5C" fill-opacity="0.35"/>
+      <ellipse cx="160" cy="380" rx="200" ry="70" fill="#C5CDD7" fill-opacity="0.22"/>
+    </g>
+    <g filter="url(#fcBlur10)">
+      <circle cx="20" cy="780" r="90" fill="#3E4A44"/><circle cx="140" cy="815" r="85" fill="#4B5751"/><circle cx="260" cy="790" r="100" fill="#3A4540"/>
+      <circle cx="370" cy="805" r="90" fill="#4B5751"/><circle cx="320" cy="715" r="55" fill="#55625B"/>
+    </g>
+  </svg>
+
+  <!-- outside: fog -->
+  <svg class="on-nebel" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs><filter id="ffBlur10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+      <linearGradient id="gFogUp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.45"/></linearGradient></defs>
+    <g filter="url(#ffBlur10)" fill="#6D7682" fill-opacity="0.45">
+      <path d="M20 844L70 640L120 844Z"/><path d="M90 844L150 600L210 844Z"/><path d="M250 844L318 616L386 844Z"/>
+    </g>
+    <rect width="390" height="844" fill="url(#gFogUp)"/>
+  </svg>
+
+  <!-- outside: city in the rain (lights dimmed by --lights) -->
+  <svg class="on-regen" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <filter id="frBlur12" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+      <filter id="frBlur6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+      <filter id="frBlur3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    </defs>
+    <g filter="url(#frBlur12)" fill="#0A0E13" fill-opacity="0.85">
+      <rect x="-20" y="430" width="150" height="520"/><rect x="120" y="370" width="110" height="580"/><rect x="250" y="450" width="170" height="480"/>
+    </g>
+    <g style="opacity: var(--lights)">
+      <g filter="url(#frBlur6)" fill="#FFC77A" fill-opacity="0.32">
+        <rect x="20" y="480" width="14" height="18"/><rect x="70" y="520" width="14" height="18"/><rect x="150" y="420" width="12" height="16"/>
+        <rect x="190" y="470" width="12" height="16"/><rect x="160" y="540" width="12" height="16"/><rect x="290" y="500" width="16" height="18"/>
+        <rect x="340" y="560" width="16" height="18"/><rect x="300" y="610" width="16" height="18"/>
+      </g>
+      <g filter="url(#frBlur3)">
+        <circle cx="40" cy="700" r="22" fill="#FFB25E" fill-opacity="0.5"/><circle cx="130" cy="725" r="16" fill="#FFB25E" fill-opacity="0.42"/>
+        <circle cx="205" cy="690" r="28" fill="#FFCF8A" fill-opacity="0.35"/><circle cx="300" cy="735" r="18" fill="#FF5A4E" fill-opacity="0.4"/>
+        <circle cx="336" cy="738" r="18" fill="#FF5A4E" fill-opacity="0.4"/><circle cx="250" cy="780" r="14" fill="#8CC4FF" fill-opacity="0.35"/>
+        <circle cx="90" cy="800" r="24" fill="#FFB25E" fill-opacity="0.3"/><circle cx="360" cy="660" r="12" fill="#5BE38C" fill-opacity="0.35"/>
+        <circle cx="170" cy="640" r="10" fill="#FFE2B0" fill-opacity="0.4"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- outside: snowy trees + falling snow -->
+  <svg class="on-schnee" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs><filter id="fwBlur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+    <g filter="url(#fwBlur8)" style="fill: var(--tree)" fill-opacity="0.75">
+      <path d="M20 844L70 640L120 844Z"/><path d="M90 844L150 600L210 844Z"/><path d="M250 844L318 616L386 844Z"/><path d="M330 844L372 700L414 844Z"/>
+    </g>
+  </svg>
+  <div class="snowfall far on-schnee"></div>
+  <div class="snowfall near on-schnee"></div>
+
+  <!-- glass: glare and flare in sunshine -->
+  <svg class="glare on-sonne" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="gGlare" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
+    <rect x="-200" y="380" width="800" height="70" fill="url(#gGlare)" transform="rotate(-38 195 415)"/>
+    <rect x="-200" y="470" width="800" height="22" fill="url(#gGlare)" transform="rotate(-38 195 481)"/>
+    <g fill="#FFFFFF"><circle cx="262" cy="196" r="18" fill-opacity="0.07"/><circle cx="214" cy="278" r="7" fill-opacity="0.1"/><circle cx="150" cy="388" r="30" fill-opacity="0.05"/></g>
+  </svg>
+
+  <!-- glass: dust and dried water spots on a clean pane -->
+  <svg class="on-sonne on-nacht on-wolken" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs><pattern id="pDust" width="97" height="113" patternUnits="userSpaceOnUse">
+      <g fill="#FFFFFF" fill-opacity="0.35"><circle cx="12" cy="18" r="0.8"/><circle cx="61" cy="9" r="0.6"/><circle cx="80" cy="64" r="1.1"/><circle cx="33" cy="88" r="0.7"/><circle cx="52" cy="47" r="0.5"/></g>
+    </pattern></defs>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1"><circle cx="58" cy="330" r="6"/><circle cx="340" cy="560" r="4.5"/><circle cx="96" cy="610" r="5"/><circle cx="300" cy="300" r="3.5"/></g>
+    <rect width="390" height="844" fill="url(#pDust)"/>
+  </svg>
+
+  <!-- glass: raindrops -->
+  <svg class="on-regen" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <pattern id="pDrops1" width="150" height="190" patternUnits="userSpaceOnUse">
+        <use href="#d-drop" x="10" y="18" width="8" height="8.8"/><use href="#d-drop" x="62" y="8" width="5" height="5.5"/><use href="#d-drop" x="100" y="40" width="12" height="13.2"/>
+        <use href="#d-drop" x="28" y="72" width="6" height="6.6"/><use href="#d-drop" x="124" y="98" width="5" height="5.5"/><use href="#d-drop" x="70" y="112" width="10" height="11"/>
+        <use href="#d-drop" x="16" y="142" width="5" height="5.5"/><use href="#d-drop" x="108" y="150" width="7" height="7.7"/><use href="#d-drop" x="48" y="166" width="4" height="4.4"/>
+        <use href="#d-drop" x="136" y="22" width="4" height="4.4"/>
+      </pattern>
+      <pattern id="pDrops2" width="230" height="170" patternUnits="userSpaceOnUse">
+        <use href="#d-drop" x="26" y="26" width="15" height="16.5"/><use href="#d-drop" x="160" y="18" width="7" height="7.7"/><use href="#d-drop" x="92" y="70" width="9" height="9.9"/>
+        <use href="#d-drop" x="190" y="100" width="13" height="14.3"/><use href="#d-drop" x="40" y="122" width="5" height="5.5"/><use href="#d-drop" x="126" y="140" width="8" height="8.8"/>
+      </pattern>
+      <pattern id="pMicro" width="23" height="19" patternUnits="userSpaceOnUse">
+        <g fill="#FFFFFF" fill-opacity="0.22"><circle cx="4" cy="5" r="0.9"/><circle cx="15" cy="3" r="0.6"/><circle cx="11" cy="13" r="1"/><circle cx="20" cy="15" r="0.7"/></g>
+      </pattern>
+      <linearGradient id="gMicroFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+      <mask id="mMicro"><rect x="0" y="620" width="390" height="224" fill="url(#gMicroFade)"/></mask>
+    </defs>
+    <rect width="390" height="844" fill="#FFFFFF" fill-opacity="0.03"/>
+    <rect width="390" height="844" fill="url(#pDrops1)"/>
+    <rect width="390" height="844" fill="url(#pDrops2)"/>
+    <rect x="0" y="620" width="390" height="224" fill="url(#pMicro)" mask="url(#mMicro)"/>
+    <rect x="39.5" y="118" width="3" height="134" rx="1.5" fill="url(#gTrail)"/>
+    <rect x="342.5" y="300" width="3" height="142" rx="1.5" fill="url(#gTrail)"/>
+    <rect x="151.5" y="560" width="3" height="142" rx="1.5" fill="url(#gTrail)"/>
+    <use href="#d-drop" x="300" y="70" width="28" height="33"/><use href="#d-drop" x="24" y="250" width="34" height="40"/>
+    <use href="#d-drop" x="350" y="210" width="22" height="26"/><use href="#d-drop" x="160" y="330" width="20" height="24"/>
+    <use href="#d-drop" x="266" y="268" width="30" height="36"/><use href="#d-drop" x="96" y="420" width="24" height="28"/>
+    <use href="#d-drop" x="326" y="440" width="36" height="42"/><use href="#d-drop" x="44" y="560" width="22" height="26"/>
+    <use href="#d-drop" x="216" y="600" width="28" height="33"/><use href="#d-drop" x="136" y="700" width="34" height="40"/>
+    <use href="#d-drop" x="356" y="760" width="22" height="26"/><use href="#d-drop" x="246" y="120" width="18" height="20"/>
+  </svg>
+  <div class="slide s1 on-regen"><i class="trail"></i><svg viewBox="-10 -10 20 20"><use href="#d-drop"/></svg></div>
+  <div class="slide s2 on-regen"><i class="trail"></i><svg viewBox="-10 -10 20 20"><use href="#d-drop"/></svg></div>
+  <div class="slide s3 on-regen"><i class="trail"></i><svg viewBox="-10 -10 20 20"><use href="#d-drop"/></svg></div>
+
+  <!-- glass: condensation (fog, snow) -->
+  <svg class="on-nebel on-schnee" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs><filter id="fwFog" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.6 -0.12"/>
+    </filter></defs>
+    <rect width="390" height="844" filter="url(#fwFog)" opacity="0.55"/>
+  </svg>
+
+  <!-- glass: frost flowers at the edges + stuck flakes (snow) -->
+  <svg class="on-schnee" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <filter id="fwFrost" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/>
+        <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 7 -3.4"/>
+      </filter>
+      <radialGradient id="gFrostEdge" cx="0.5" cy="0.42" r="0.72"><stop offset="0.55" stop-color="#000000"/><stop offset="0.85" stop-color="#9A9A9A"/><stop offset="1" stop-color="#FFFFFF"/></radialGradient>
+      <mask id="mFrost"><rect width="390" height="844" fill="url(#gFrostEdge)"/></mask>
+    </defs>
+    <rect width="390" height="844" filter="url(#fwFrost)" mask="url(#mFrost)"/>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round">
+      <path d="M0 830L40 790L78 760L104 730M40 790L34 768M40 790L60 794M78 760L70 740M78 760L98 766M58 776L52 760M58 776L72 780M92 744L90 728M92 744L106 746"/>
+      <path d="M0 780L28 760L50 732M28 760L18 748M28 760L40 766M42 742L36 730M42 742L54 744"/>
+      <path d="M390 40L352 70L330 100L318 128M352 70L360 88M352 70L336 64M330 100L338 116M330 100L314 96M340 86L348 98M340 86L326 82"/>
+      <path d="M390 120L366 140L356 162M366 140L376 154M366 140L352 134"/>
+    </g>
+    <use href="#d-flake" x="22" y="96" width="14" height="14"/><use href="#d-flake" x="352" y="320" width="10" height="10"/>
+    <use href="#d-flake" x="14" y="430" width="11" height="11"/><use href="#d-flake" x="360" y="640" width="13" height="13"/>
+    <use href="#d-flake" x="300" y="22" width="9" height="9"/><use href="#d-flake" x="120" y="812" width="10" height="10"/>
+  </svg>
+
+  <div class="vignette"></div>
+</div>
+
+<main class="app" id="app" aria-busy="true">
+  <header class="header">
+    <div>
+      <div class="city-pick">
+        <h1 class="city" id="city">Stuttgart</h1>
+        <svg class="city-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <select class="city-select" id="citySelect" aria-label="Stadt wählen"></select>
+      </div>
+      <p class="datetime" id="datetime">&nbsp;</p>
+    </div>
+    <button class="icon-btn" id="refreshBtn" type="button" aria-label="Aktualisieren">
+      <svg aria-hidden="true"><use href="#ic-refresh"/></svg>
+    </button>
+  </header>
+
+  <section class="hero" aria-labelledby="t-now">
+    <h2 class="sr-only" id="t-now">Aktuell</h2>
+    <div class="hero-temp" id="nowTemp">–°</div>
+    <p class="hero-desc" id="nowDesc">Wird geladen …</p>
+  </section>
+
+  <section class="panel" aria-label="Aktuelle Werte">
+    <dl class="stats">
+      <div><dt>Wind</dt><dd id="nowWind">–</dd></div>
+      <div><dt>Luft&shy;feuchtig&shy;keit</dt><dd id="nowHum">–</dd></div>
+      <div><dt>Regen&shy;wahr&shy;schein&shy;lich&shy;keit</dt><dd id="nowPop">–</dd></div>
+    </dl>
+    <p class="section-msg" id="forecastMsg" hidden></p>
+  </section>
+
+  <section class="panel" aria-labelledby="t-hourly">
+    <h2 class="panel-title" id="t-hourly">Stündliche Vorhersage</h2>
+    <ul class="hourly" id="hourly" aria-label="Nächste 24 Stunden"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="t-radar">
+    <h2 class="panel-title" id="t-radar">Regenradar</h2>
+    <div class="radar-wrap">
+      <div class="radar-map" id="radarMap" role="region" aria-label="Regenradar-Karte rund um Stuttgart"></div>
+      <div class="radar-msg" id="radarMsg" hidden></div>
+    </div>
+    <div class="radar-controls">
+      <button class="play-btn" id="radarPlay" type="button" aria-label="Abspielen" aria-pressed="false" disabled>
+        <svg aria-hidden="true"><use href="#ic-play"/></svg>
+      </button>
+      <div class="radar-info">
+        <div class="radar-time" aria-live="polite"><span id="radarTime">–</span><span class="ago" id="radarAgo"></span></div>
+        <div class="radar-ticks" id="radarTicks" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-week">
+    <h2 class="panel-title" id="t-week">7-Tage-Vorhersage</h2>
+    <div class="legend" aria-hidden="true">
+      <span><i class="lk lk-max"></i>Höchstwert</span>
+      <span><i class="lk lk-min"></i>Tiefstwert</span>
+    </div>
+    <div class="week" id="week">
+      <div class="week-sel" id="weekSel"></div>
+      <div class="week-days" id="weekDays"></div>
+      <div class="week-plot" id="weekPlot" aria-hidden="true"></div>
+      <div class="week-pop" id="weekPop" aria-hidden="true"></div>
+    </div>
+    <div class="week-detail" id="weekDetail" aria-live="polite" hidden>
+      <div class="wd-title"><b id="wdDay"></b><span id="wdText"></span></div>
+      <div class="wd-vals">
+        <span><i class="lk lk-max" aria-hidden="true"></i><span class="sr-only">Höchstwert</span><b id="wdMax"></b></span>
+        <span><i class="lk lk-min" aria-hidden="true"></i><span class="sr-only">Tiefstwert</span><b id="wdMin"></b></span>
+        <span class="pop"><svg aria-hidden="true" viewBox="0 0 16 16"><use href="#ic-drop"/></svg><span class="sr-only">Regenwahrscheinlichkeit</span><b id="wdPop"></b></span>
+      </div>
+    </div>
+    <div class="sr-only">
+      <table id="weekTable">
+        <caption>7-Tage-Vorhersage als Tabelle</caption>
+        <thead><tr><th scope="col">Tag</th><th scope="col">Wetter</th><th scope="col">Höchstwert</th><th scope="col">Tiefstwert</th><th scope="col">Regenwahrscheinlichkeit</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-dust">
+    <h2 class="panel-title" id="t-dust">Feinstaub</h2>
+    <div id="dustBody">
+      <div class="aq-head">
+        <span class="status-dot" id="dustDot"></span>
+        <span class="aq-label" id="dustLabel">–</span>
+        <span class="aq-index" id="dustIndex"></span>
+      </div>
+      <div class="aq-scale" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <i class="aq-marker" id="dustMarker" hidden></i>
+      </div>
+      <div class="aq-values">
+        <div>
+          <span class="aq-name">PM2,5</span>
+          <span class="aq-num" id="pm25">–</span><span class="aq-unit">µg/m³</span>
+          <div class="aq-band"><span class="status-dot" id="pm25Dot"></span><span id="pm25Band">–</span></div>
+        </div>
+        <div>
+          <span class="aq-name">PM10</span>
+          <span class="aq-num" id="pm10">–</span><span class="aq-unit">µg/m³</span>
+          <div class="aq-band"><span class="status-dot" id="pm10Dot"></span><span id="pm10Band">–</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="section-msg" id="dustMsg" hidden></p>
+  </section>
+
+  <section class="panel" aria-labelledby="t-pollen">
+    <h2 class="panel-title" id="t-pollen">Pollenflug<span class="aside">Heute</span></h2>
+    <ul class="pollen-list" id="pollenList"></ul>
+    <p class="section-msg" id="pollenMsg" hidden></p>
+  </section>
+
+  <footer class="footer">
+    <p id="updated">Wird geladen …</p>
+    <p>Wetter: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (<span id="modelName">DWD ICON</span>) ·
+       Feinstaub &amp; Pollen: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CAMS) ·
+       Radar: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> ·
+       Karte: © OpenStreetMap-Mitwirkende</p>
+  </footer>
+</main>
+
+<noscript><p style="padding:24px">Bitte JavaScript aktivieren, um die Wetter-App zu nutzen.</p></noscript>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+'use strict';
+
+/* =====================================================================
+   CONFIG
+   ===================================================================== */
+const CONFIG = {
+  defaultCity: 'Stuttgart',
+  storageKey: 'wetter.stadt',   // remembers the last chosen city on this device
+  tz: 'Europe/Berlin',
+  locale: 'de-DE',
+  hoursAhead: 24,
+  radar: { zoom: 8, minZoom: 5, maxZoom: 10, frameMs: 650, lastFramePauseMs: 1600, opacity: 0.8 },
+};
+
+const API = {
+  forecast: 'https://api.open-meteo.com/v1/dwd-icon',        // DWD ICON (seamless)
+  forecastFallback: 'https://api.open-meteo.com/v1/forecast', // used only if the DWD endpoint fails
+  air: 'https://air-quality-api.open-meteo.com/v1/air-quality',
+  radar: 'https://api.rainviewer.com/public/weather-maps.json',
+};
+
+/* Selectable cities. Coordinates from the Open-Meteo geocoding API (2026-12-08);
+   Stuttgart keeps the coordinates of the original brief. `short` = label on the map. */
+const CITIES = [
+  { name: 'Augsburg', lat: 48.37154, lon: 10.89851 },
+  { name: 'Berlin', lat: 52.52437, lon: 13.41053 },
+  { name: 'Bonn', lat: 50.73438, lon: 7.09549 },
+  { name: 'Bremen', lat: 53.07582, lon: 8.80717 },
+  { name: 'Dortmund', lat: 51.51494, lon: 7.466 },
+  { name: 'Dresden', lat: 51.05089, lon: 13.73832 },
+  { name: 'Düsseldorf', lat: 51.22319, lon: 6.77927 },
+  { name: 'Erfurt', lat: 50.97734, lon: 11.03536 },
+  { name: 'Essen', lat: 51.45657, lon: 7.01228 },
+  { name: 'Frankfurt am Main', short: 'Frankfurt', lat: 50.11552, lon: 8.68417 },
+  { name: 'Freiburg im Breisgau', short: 'Freiburg', lat: 47.9959, lon: 7.85222 },
+  { name: 'Hamburg', lat: 53.55073, lon: 9.99302 },
+  { name: 'Hannover', lat: 52.37052, lon: 9.73322 },
+  { name: 'Heidelberg', lat: 49.40768, lon: 8.69079 },
+  { name: 'Karlsruhe', lat: 49.00937, lon: 8.40444 },
+  { name: 'Kiel', lat: 54.32133, lon: 10.13489 },
+  { name: 'Köln', lat: 50.93333, lon: 6.95 },
+  { name: 'Konstanz', lat: 47.66033, lon: 9.17582 },
+  { name: 'Leipzig', lat: 51.33962, lon: 12.37129 },
+  { name: 'Lübeck', lat: 53.86893, lon: 10.68729 },
+  { name: 'Magdeburg', lat: 52.13129, lon: 11.63189 },
+  { name: 'Mainz', lat: 49.98185, lon: 8.28008 },
+  { name: 'Mannheim', lat: 49.4891, lon: 8.46694 },
+  { name: 'München', lat: 48.13743, lon: 11.57549 },
+  { name: 'Münster', lat: 51.96236, lon: 7.62571 },
+  { name: 'Nürnberg', lat: 49.45421, lon: 11.07752 },
+  { name: 'Potsdam', lat: 52.39886, lon: 13.06566 },
+  { name: 'Regensburg', lat: 49.01513, lon: 12.10161 },
+  { name: 'Rostock', lat: 54.0887, lon: 12.14049 },
+  { name: 'Saarbrücken', lat: 49.23262, lon: 7.00982 },
+  { name: 'Stuttgart', lat: 48.7758, lon: 9.1829 },
+  { name: 'Ulm', lat: 48.39841, lon: 9.99155 },
+  { name: 'Wiesbaden', lat: 50.08601, lon: 8.24435 },
+  { name: 'Würzburg', lat: 49.79391, lon: 9.95121 },
+].sort((a, b) => a.name.localeCompare(b.name, 'de'));
+
+/* Extra labels for the simplified map only (not selectable) */
+const MAP_ONLY_LABELS = [
+  { name: 'Heilbronn', lat: 49.13995, lon: 9.22054 },
+  { name: 'Tübingen', lat: 48.52266, lon: 9.05222 },
+  { name: 'Pforzheim', lat: 48.88436, lon: 8.69892 },
+  { name: 'Reutlingen', lat: 48.49144, lon: 9.20427 },
+  { name: 'Ludwigsburg', lat: 48.89731, lon: 9.19161 },
+  { name: 'Esslingen', lat: 48.73961, lon: 9.30473 },
+];
+
+/* WMO weather codes -> German text + icon */
+const WMO = {
+  0:  { day: 'Sonnig', night: 'Klar', icon: 'clear' },
+  1:  { day: 'Überwiegend sonnig', night: 'Überwiegend klar', icon: 'partly' },
+  2:  { text: 'Teilweise bewölkt', icon: 'partly' },
+  3:  { text: 'Bedeckt', icon: 'cloudy' },
+  45: { text: 'Nebel', icon: 'fog' },
+  48: { text: 'Reifnebel', icon: 'fog' },
+  51: { text: 'Leichter Nieselregen', icon: 'drizzle' },
+  53: { text: 'Nieselregen', icon: 'drizzle' },
+  55: { text: 'Starker Nieselregen', icon: 'drizzle' },
+  56: { text: 'Gefrierender Nieselregen', icon: 'sleet' },
+  57: { text: 'Starker gefrierender Nieselregen', icon: 'sleet' },
+  61: { text: 'Leichter Regen', icon: 'rain' },
+  63: { text: 'Regen', icon: 'rain' },
+  65: { text: 'Starker Regen', icon: 'rain' },
+  66: { text: 'Gefrierender Regen', icon: 'sleet' },
+  67: { text: 'Starker gefrierender Regen', icon: 'sleet' },
+  71: { text: 'Leichter Schneefall', icon: 'snow' },
+  73: { text: 'Schneefall', icon: 'snow' },
+  75: { text: 'Starker Schneefall', icon: 'snow' },
+  77: { text: 'Schneegriesel', icon: 'snow' },
+  80: { text: 'Leichte Regenschauer', icon: 'rain' },
+  81: { text: 'Regenschauer', icon: 'rain' },
+  82: { text: 'Heftige Regenschauer', icon: 'rain' },
+  85: { text: 'Leichte Schneeschauer', icon: 'snow' },
+  86: { text: 'Starke Schneeschauer', icon: 'snow' },
+  95: { text: 'Gewitter', icon: 'thunder' },
+  96: { text: 'Gewitter mit Hagel', icon: 'thunder' },
+  99: { text: 'Schweres Gewitter mit Hagel', icon: 'thunder' },
+};
+
+/* European AQI bands (Open-Meteo docs: 0-20 good ... >100 extremely poor) */
+const AQI_BANDS = [
+  { max: 20,       label: 'Gut',             color: 'var(--c-good)' },
+  { max: 40,       label: 'Befriedigend',    color: 'var(--c-fair)' },
+  { max: 60,       label: 'Mäßig',           color: 'var(--c-moderate)' },
+  { max: 80,       label: 'Schlecht',        color: 'var(--c-poor)' },
+  { max: 100,      label: 'Sehr schlecht',   color: 'var(--c-very-poor)' },
+  { max: Infinity, label: 'Extrem schlecht', color: 'var(--c-extreme)' },
+];
+
+/* Pollen types and level thresholds in grains/m³ (NAB scale: low / moderate / high / very high).
+   Adjust the numbers here if you prefer another scale. */
+const POLLEN = [
+  { key: 'alder_pollen',   name: 'Erle',     scale: 'tree' },
+  { key: 'birch_pollen',   name: 'Birke',    scale: 'tree' },
+  { key: 'grass_pollen',   name: 'Gräser',   scale: 'grass' },
+  { key: 'mugwort_pollen', name: 'Beifuß',   scale: 'weed' },
+  { key: 'ragweed_pollen', name: 'Ambrosia', scale: 'weed' },
+];
+const POLLEN_SCALE = { tree: [15, 90, 1500], grass: [5, 20, 200], weed: [10, 50, 500] };
+const POLLEN_LEVELS = [
+  { label: 'keine',     color: 'var(--c-none)' },
+  { label: 'gering',    color: 'var(--c-good)' },
+  { label: 'mittel',    color: 'var(--c-moderate)' },
+  { label: 'hoch',      color: 'var(--c-poor)' },
+  { label: 'sehr hoch', color: 'var(--c-very-poor)' },
+];
+
+/* 8-point compass in German */
+const COMPASS = ['N', 'NO', 'O', 'SO', 'S', 'SW', 'W', 'NW'];
+
+/* =====================================================================
+   HELPERS
+   ===================================================================== */
+const SVG_NS = 'http://www.w3.org/2000/svg';
+const $ = (sel) => document.querySelector(sel);
+const NBSP = ' ';
+
+const fmtClock = new Intl.DateTimeFormat(CONFIG.locale, { timeZone: CONFIG.tz, hour: '2-digit', minute: '2-digit' });
+const fmtHeaderDate = new Intl.DateTimeFormat(CONFIG.locale, { timeZone: CONFIG.tz, weekday: 'long', day: 'numeric', month: 'long' });
+const fmtWeekdayShort = new Intl.DateTimeFormat(CONFIG.locale, { timeZone: 'UTC', weekday: 'short' });
+const fmtWeekdayLong = new Intl.DateTimeFormat(CONFIG.locale, { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'short' });
+
+const isNum = (v) => typeof v === 'number' && Number.isFinite(v);
+function fmtTemp(t) {
+  if (!isNum(t)) return '–';
+  const r = Math.round(t);
+  return (r < 0 ? '−' + Math.abs(r) : String(r)) + '°';
+}
+const fmtPct = (p) => (isNum(p) ? Math.round(p) + NBSP + '%' : '–');
+const compass = (deg) => COMPASS[Math.round((((deg % 360) + 360) % 360) / 45) % 8];
+
+/* "2026-12-07" -> Date at noon UTC (safe for weekday formatting) */
+function dateFromISO(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d, 12));
+}
+
+function svgEl(tag, attrs = {}, parent) {
+  const el = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  if (parent) parent.appendChild(el);
+  return el;
+}
+function iconEl(id, cls = 'wx-icon', viewBox = '0 0 64 64') {
+  const svg = svgEl('svg', { class: cls, viewBox, 'aria-hidden': 'true' });
+  svgEl('use', { href: '#' + id }, svg);
+  return svg;
+}
+function popEl(p) {
+  const span = document.createElement('span');
+  span.className = 'pop';
+  span.append(iconEl('ic-drop', '', '0 0 16 16'), document.createTextNode(fmtPct(p)));
+  return span;
+}
+function setIcon(svg, id) { svg.querySelector('use').setAttribute('href', '#' + id); }
+
+function wx(code, isDay = true) {
+  const w = WMO[code] || { text: 'Unbekannt', icon: 'cloudy' };
+  const text = w.text || (isDay ? w.day : w.night);
+  let icon = w.icon;
+  if (icon === 'clear' || icon === 'partly') icon += isDay ? '-day' : '-night';
+  return { text, icon: 'wx-' + icon };
+}
+
+/* Weather code + day/night -> the scene seen through the window */
+function lookFor(code, isDay) {
+  const kind = (WMO[code] || { icon: 'cloudy' }).icon;
+  if (kind === 'clear' || kind === 'partly') return isDay ? 'sonne' : 'nacht';
+  if (kind === 'cloudy') return isDay ? 'wolken' : 'nacht';
+  if (kind === 'fog') return 'nebel';
+  if (kind === 'snow') return isDay ? 'schnee-tag' : 'schnee-nacht';
+  return isDay ? 'regen-tag' : 'regen-nacht'; // drizzle, rain, sleet, thunder
+}
+
+function applyLook(look) {
+  document.body.dataset.look = look;
+  const theme = getComputedStyle(document.body).getPropertyValue('--theme').trim();
+  if (theme) document.querySelector('meta[name="theme-color"]').setAttribute('content', theme);
+}
+
+async function getJSON(url, timeoutMs = 15000) {
+  const ctrl = new AbortController();
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => { ctrl.abort(); reject(new Error('Zeitüberschreitung')); }, timeoutMs);
+  });
+  const request = (async () => {
+    let res;
+    try {
+      res = await fetch(url, { signal: ctrl.signal, cache: 'no-store' });
+    } catch (err) {
+      // Some sandboxed previews relay fetch via postMessage and cannot clone an AbortSignal.
+      if (err && err.name === 'DataCloneError') res = await fetch(url, { cache: 'no-store' });
+      else throw err;
+    }
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  })();
+  try {
+    return await Promise.race([request, timeout]);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function showMsg(el, text) { el.textContent = text; el.hidden = !text; }
+
+/* =====================================================================
+   DATA LOADING
+   ===================================================================== */
+function forecastUrl(base) {
+  const p = new URLSearchParams({
+    latitude: state.city.lat,
+    longitude: state.city.lon,
+    timezone: CONFIG.tz,
+    forecast_days: 7,
+    current: 'temperature_2m,relative_humidity_2m,is_day,weather_code,wind_speed_10m,wind_direction_10m',
+    hourly: 'temperature_2m,precipitation_probability,weather_code,is_day',
+    daily: 'weather_code,temperature_2m_max,temperature_2m_min',
+  });
+  return base + '?' + p.toString();
+}
+
+function checkForecast(d) {
+  if (!d || !d.current || !d.hourly || !d.daily || !Array.isArray(d.hourly.time)) throw new Error('Unerwartete Antwort');
+  return d;
+}
+
+async function loadForecast() {
+  try {
+    return { data: checkForecast(await getJSON(forecastUrl(API.forecast))), model: 'DWD ICON' };
+  } catch (err) {
+    console.warn('DWD ICON request failed, using fallback:', err);
+    return { data: checkForecast(await getJSON(forecastUrl(API.forecastFallback))), model: 'Open-Meteo Best Match' };
+  }
+}
+
+async function loadAir() {
+  const p = new URLSearchParams({
+    latitude: state.city.lat,
+    longitude: state.city.lon,
+    timezone: CONFIG.tz,
+    forecast_days: 1,
+    domains: 'cams_europe',
+    current: 'pm2_5,pm10,european_aqi_pm2_5,european_aqi_pm10',
+    hourly: POLLEN.map((x) => x.key).join(','),
+  });
+  return getJSON(API.air + '?' + p.toString());
+}
+
+/* =====================================================================
+   RENDER: CURRENT + HOURLY
+   ===================================================================== */
+function restoreCity() {
+  let saved = null;
+  try { saved = localStorage.getItem(CONFIG.storageKey); } catch (e) { /* storage unavailable */ }
+  return CITIES.find((c) => c.name === saved) || CITIES.find((c) => c.name === CONFIG.defaultCity);
+}
+const state = { week: null, loading: false, today: null, selDay: 0, city: restoreCity() };
+
+function currentHourIndex(f) {
+  const key = String(f.current.time || '').slice(0, 13);
+  const idx = f.hourly.time.findIndex((t) => t.slice(0, 13) === key);
+  return idx >= 0 ? idx : 0;
+}
+
+function renderCurrent(f, i0) {
+  const c = f.current;
+  const w = wx(c.weather_code, !!c.is_day);
+  $('#nowTemp').textContent = fmtTemp(c.temperature_2m);
+  $('#nowDesc').textContent = w.text;
+
+  const wind = $('#nowWind');
+  wind.replaceChildren();
+  if (isNum(c.wind_speed_10m)) {
+    const unit = document.createElement('span');
+    unit.className = 'unit';
+    unit.textContent = 'km/h' + (isNum(c.wind_direction_10m) ? ' ' + compass(c.wind_direction_10m) : '');
+    wind.append(document.createTextNode(String(Math.round(c.wind_speed_10m))), unit);
+  } else {
+    wind.textContent = '–';
+  }
+  $('#nowHum').textContent = fmtPct(c.relative_humidity_2m);
+  $('#nowPop').textContent = fmtPct(f.hourly.precipitation_probability?.[i0]);
+  applyLook(lookFor(c.weather_code, !!c.is_day));
+}
+
+function renderHourly(f, i0) {
+  const list = $('#hourly');
+  list.replaceChildren();
+  const h = f.hourly;
+  for (let k = 0; k <= CONFIG.hoursAhead; k++) {
+    const i = i0 + k;
+    if (i >= h.time.length) break;
+    const isNow = k === 0;
+    const code = isNow ? f.current.weather_code : h.weather_code[i];
+    const isDay = !!(isNow ? f.current.is_day : h.is_day?.[i] ?? 1);
+    const temp = isNow ? f.current.temperature_2m : h.temperature_2m[i];
+    const pop = h.precipitation_probability?.[i];
+    const w = wx(code, isDay);
+    const timeLabel = isNow ? 'Jetzt' : h.time[i].slice(11, 16);
+
+    const li = document.createElement('li');
+    li.className = 'hour' + (isNow ? ' is-now' : '');
+    li.setAttribute('aria-label', `${timeLabel}: ${w.text}, ${fmtTemp(temp)}, Regenwahrscheinlichkeit ${fmtPct(pop)}`);
+    const t = document.createElement('span');
+    t.className = 'hour-time';
+    t.textContent = timeLabel;
+    const temperature = document.createElement('span');
+    temperature.className = 'hour-temp';
+    temperature.textContent = fmtTemp(temp);
+    li.append(t, iconEl(w.icon), temperature, popEl(pop));
+    list.appendChild(li);
+  }
+}
+
+/* =====================================================================
+   RENDER: 7-DAY CHART
+   ===================================================================== */
+function buildWeek(f) {
+  const d = f.daily;
+  const h = f.hourly;
+  return d.time.map((date, i) => {
+    // Daily max precipitation probability from the hourly values of that day
+    let pop = null;
+    h.time.forEach((t, j) => {
+      const v = h.precipitation_probability?.[j];
+      if (t.startsWith(date) && isNum(v)) pop = pop === null ? v : Math.max(pop, v);
+    });
+    const w = wx(d.weather_code[i], true);
+    const day = dateFromISO(date);
+    return {
+      date,
+      short: i === 0 ? 'Heute' : fmtWeekdayShort.format(day).replace('.', ''),
+      long: i === 0 ? 'Heute, ' + fmtWeekdayLong.format(day).split(', ')[1] : fmtWeekdayLong.format(day),
+      max: d.temperature_2m_max[i],
+      min: d.temperature_2m_min[i],
+      pop,
+      text: w.text,
+      icon: w.icon,
+    };
+  });
+}
+
+/* Monotone cubic (Fritsch-Carlson) path: smooth without overshooting the data */
+function smoothPath(pts) {
+  const n = pts.length;
+  const r = (v) => Math.round(v * 10) / 10;
+  if (n === 0) return '';
+  if (n < 3) return pts.map((p, i) => (i ? 'L' : 'M') + r(p.x) + ',' + r(p.y)).join('');
+  const dx = [], m = [], t = [];
+  for (let i = 0; i < n - 1; i++) {
+    dx[i] = pts[i + 1].x - pts[i].x;
+    m[i] = (pts[i + 1].y - pts[i].y) / dx[i];
+  }
+  t[0] = m[0];
+  t[n - 1] = m[n - 2];
+  for (let i = 1; i < n - 1; i++) t[i] = m[i - 1] * m[i] <= 0 ? 0 : (m[i - 1] + m[i]) / 2;
+  for (let i = 0; i < n - 1; i++) {
+    if (m[i] === 0) { t[i] = 0; t[i + 1] = 0; continue; }
+    const a = t[i] / m[i], b = t[i + 1] / m[i], s = a * a + b * b;
+    if (s > 9) { const k = 3 / Math.sqrt(s); t[i] = k * a * m[i]; t[i + 1] = k * b * m[i]; }
+  }
+  let path = 'M' + r(pts[0].x) + ',' + r(pts[0].y);
+  for (let i = 0; i < n - 1; i++) {
+    const h3 = dx[i] / 3;
+    path += 'C' + r(pts[i].x + h3) + ',' + r(pts[i].y + t[i] * h3) + ' ' +
+      r(pts[i + 1].x - h3) + ',' + r(pts[i + 1].y - t[i + 1] * h3) + ' ' +
+      r(pts[i + 1].x) + ',' + r(pts[i + 1].y);
+  }
+  return path;
+}
+
+function drawWeek() {
+  const days = state.week;
+  if (!days || !days.length) return;
+  const n = days.length;
+
+  // Day buttons (label + icon); tap or keyboard selects a day
+  const dayRow = $('#weekDays');
+  dayRow.replaceChildren();
+  days.forEach((d, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'week-day';
+    b.setAttribute('aria-label', `${d.long}: ${d.text}, Höchstwert ${fmtTemp(d.max)}, Tiefstwert ${fmtTemp(d.min)}, Regenwahrscheinlichkeit ${fmtPct(d.pop)}`);
+    const label = document.createElement('span');
+    label.textContent = d.short;
+    b.append(label, iconEl(d.icon));
+    b.addEventListener('click', () => selectDay(i));
+    b.addEventListener('focus', () => selectDay(i));
+    dayRow.appendChild(b);
+  });
+
+  // Plot: high/low lines with direct labels
+  const plot = $('#weekPlot');
+  plot.replaceChildren();
+  const W = Math.max(260, Math.round(plot.clientWidth));
+  const H = 124, padTop = 20, padBottom = 22;
+  const colW = W / n;
+  const svg = svgEl('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}` }, plot);
+  const valid = days.filter((d) => isNum(d.max) && isNum(d.min));
+  let lo = valid.length ? Math.min(...valid.map((d) => d.min)) : 0;
+  let hi = valid.length ? Math.max(...valid.map((d) => d.max)) : 1;
+  if (hi - lo < 6) { const mid = (hi + lo) / 2; lo = mid - 3; hi = mid + 3; }
+  const y = (t) => padTop + (1 - (t - lo) / (hi - lo)) * (H - padTop - padBottom);
+  const cx = (i) => colW * (i + 0.5);
+  const maxPts = days.map((d, i) => (isNum(d.max) ? { x: cx(i), y: y(d.max) } : null)).filter(Boolean);
+  const minPts = days.map((d, i) => (isNum(d.min) ? { x: cx(i), y: y(d.min) } : null)).filter(Boolean);
+  if (maxPts.length > 1 && maxPts.length === minPts.length) {
+    svgEl('path', { class: 'w-band', d: smoothPath(maxPts) + smoothPath(minPts.slice().reverse()).replace(/^M/, 'L') + 'Z' }, svg);
+  }
+  svgEl('path', { class: 'w-line max', d: smoothPath(maxPts) }, svg);
+  svgEl('path', { class: 'w-line min', d: smoothPath(minPts) }, svg);
+  days.forEach((d, i) => {
+    if (isNum(d.max)) {
+      svgEl('circle', { class: 'w-dot max', cx: cx(i), cy: y(d.max), r: 4 }, svg);
+      svgEl('text', { class: 'w-val-max', x: cx(i), y: y(d.max) - 10, 'text-anchor': 'middle' }, svg).textContent = fmtTemp(d.max);
+    }
+    if (isNum(d.min)) {
+      svgEl('circle', { class: 'w-dot min', cx: cx(i), cy: y(d.min), r: 4 }, svg);
+      svgEl('text', { class: 'w-val-min', x: cx(i), y: y(d.min) + 20, 'text-anchor': 'middle' }, svg).textContent = fmtTemp(d.min);
+    }
+  });
+
+  // Daily precipitation probability
+  const popRow = $('#weekPop');
+  popRow.replaceChildren(...days.map((d) => popEl(d.pop)));
+
+  // Select a day by tapping anywhere in its column
+  const week = $('#week');
+  week.onpointerdown = (e) => {
+    if (e.target.closest('.week-day')) return;
+    const r = week.getBoundingClientRect();
+    selectDay(Math.max(0, Math.min(n - 1, Math.floor(((e.clientX - r.left) / r.width) * n))));
+  };
+  selectDay(Math.min(state.selDay ?? 0, n - 1));
+}
+
+function selectDay(i) {
+  const d = state.week?.[i];
+  if (!d) return;
+  state.selDay = i;
+  const n = state.week.length;
+  const sel = $('#weekSel');
+  sel.style.left = `calc(${(i / n) * 100}% + 2px)`;
+  sel.style.width = `calc(${100 / n}% - 4px)`;
+  [...$('#weekDays').children].forEach((b, k) => b.classList.toggle('is-sel', k === i));
+  $('#wdDay').textContent = d.long;
+  $('#wdText').textContent = d.text;
+  $('#wdMax').textContent = fmtTemp(d.max);
+  $('#wdMin').textContent = fmtTemp(d.min);
+  $('#wdPop').textContent = fmtPct(d.pop);
+  $('#weekDetail').hidden = false;
+}
+
+function renderWeekTable(days) {
+  const tbody = $('#weekTable tbody');
+  tbody.replaceChildren();
+  days.forEach((d) => {
+    const tr = document.createElement('tr');
+    [d.long, d.text, fmtTemp(d.max), fmtTemp(d.min), fmtPct(d.pop)].forEach((v, i) => {
+      const cell = document.createElement(i === 0 ? 'th' : 'td');
+      if (i === 0) cell.scope = 'row';
+      cell.textContent = v;
+      tr.appendChild(cell);
+    });
+    tbody.appendChild(tr);
+  });
+}
+
+/* =====================================================================
+   RENDER: FINE DUST + POLLEN
+   ===================================================================== */
+const aqiBand = (v) => AQI_BANDS.find((b) => v <= b.max);
+
+function renderDust(a) {
+  const c = a.current || {};
+  const sub25 = c.european_aqi_pm2_5, sub10 = c.european_aqi_pm10;
+  const subs = [sub25, sub10].filter(isNum);
+  if (!subs.length) throw new Error('Keine Feinstaubwerte');
+  const worst = Math.max(...subs);
+  const band = aqiBand(worst);
+  $('#dustDot').style.background = band.color;
+  $('#dustLabel').textContent = band.label;
+  $('#dustIndex').textContent = 'EU-Luftqualitätsindex ' + Math.round(worst);
+  const marker = $('#dustMarker');
+  marker.style.left = (Math.min(worst, 120) / 120) * 100 + '%';
+  marker.hidden = false;
+  [['pm25', c.pm2_5, sub25], ['pm10', c.pm10, sub10]].forEach(([id, val, sub]) => {
+    $('#' + id).textContent = isNum(val) ? String(Math.round(val)) : '–';
+    const b = isNum(sub) ? aqiBand(sub) : null;
+    $('#' + id + 'Dot').style.background = b ? b.color : 'var(--c-none)';
+    $('#' + id + 'Band').textContent = b ? b.label : 'keine Daten';
+  });
+  $('#dustBody').hidden = false;
+  showMsg($('#dustMsg'), '');
+}
+
+function pollenLevel(v, scale) {
+  if (!isNum(v) || v < 1) return 0;
+  const t = POLLEN_SCALE[scale];
+  if (v < t[0]) return 1;
+  if (v < t[1]) return 2;
+  if (v < t[2]) return 3;
+  return 4;
+}
+
+function renderPollen(a, today) {
+  const h = a.hourly || {};
+  const times = h.time || [];
+  const list = $('#pollenList');
+  list.replaceChildren();
+  let anyData = false;
+  const rows = POLLEN.map((p) => {
+    const vals = (h[p.key] || []).filter((v, j) => isNum(v) && (!today || String(times[j]).startsWith(today)));
+    if (vals.length) anyData = true;
+    return { ...p, value: vals.length ? Math.max(...vals) : null };
+  });
+  if (!anyData) {
+    showMsg($('#pollenMsg'), 'Außerhalb der Pollensaison – derzeit liegen keine Pollenflugdaten vor.');
+    return;
+  }
+  showMsg($('#pollenMsg'), '');
+  rows.forEach((p) => {
+    const lvl = pollenLevel(p.value, p.scale);
+    const level = POLLEN_LEVELS[lvl];
+    const li = document.createElement('li');
+    li.setAttribute('aria-label', `${p.name}: ${isNum(p.value) ? level.label : 'keine Daten'}`);
+    const name = document.createElement('span');
+    name.className = 'p-name';
+    name.textContent = p.name;
+    const dots = document.createElement('span');
+    dots.className = 'p-dots';
+    dots.setAttribute('aria-hidden', 'true');
+    for (let k = 1; k <= 4; k++) {
+      const dot = document.createElement('i');
+      if (k <= lvl) dot.style.background = level.color;
+      dots.appendChild(dot);
+    }
+    const levelText = document.createElement('span');
+    levelText.className = 'p-level';
+    levelText.textContent = isNum(p.value) ? level.label : 'keine Daten';
+    li.append(name, dots, levelText);
+    list.appendChild(li);
+  });
+}
+
+/* =====================================================================
+   RADAR (Leaflet + RainViewer)
+   ===================================================================== */
+const radar = { map: null, host: '', frames: [], layers: new Map(), idx: -1, timer: null, playing: false };
+
+function initMap() {
+  if (radar.map) return true;
+  if (!window.L) {
+    showMsg($('#radarMsg'), 'Die Karte konnte nicht geladen werden. Bitte Internetverbindung prüfen und aktualisieren.');
+    return false;
+  }
+  const mobile = L.Browser.mobile;
+  const map = L.map('radarMap', {
+    center: [state.city.lat, state.city.lon],
+    zoom: CONFIG.radar.zoom,
+    minZoom: CONFIG.radar.minZoom,
+    maxZoom: CONFIG.radar.maxZoom,
+    zoomControl: false,
+    dragging: !mobile,          // one-finger swipes scroll the page on phones
+    touchZoom: 'center',        // pinch zoom keeps Stuttgart centered
+    scrollWheelZoom: false,
+  });
+  L.control.zoom({ position: 'topright', zoomInTitle: 'Vergrößern', zoomOutTitle: 'Verkleinern' }).addTo(map);
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+
+  map.createPane('radar').style.zIndex = 350;
+  map.getPane('radar').classList.add('leaflet-radar-pane');
+
+  // Base map. OpenStreetMap tiles need a web address (they are blocked for file:// pages,
+  // which send no referrer), so pages opened from a file get a simplified map with city labels.
+  const webPage = location.protocol === 'https:' || location.protocol === 'http:';
+  if (webPage) {
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      className: 'osm-dark',
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende',
+    }).addTo(map);
+  } else {
+    [...CITIES, ...MAP_ONLY_LABELS].forEach((c) => {
+      L.circleMarker([c.lat, c.lon], { radius: 2.5, weight: 0, fillColor: '#ffffff', fillOpacity: 0.7, interactive: false })
+        .bindTooltip(c.short || c.name, { permanent: true, direction: 'right', offset: [4, 0], className: 'map-label', interactive: false })
+        .addTo(map);
+    });
+    map.attributionControl.addAttribution('Vereinfachte Karte');
+  }
+  map.attributionControl.addAttribution('<a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a>');
+
+  radar.cityMarker = L.circleMarker([state.city.lat, state.city.lon], {
+    radius: 6, color: '#ffffff', weight: 2, fillColor: '#ffffff', fillOpacity: 0.35, interactive: false,
+  }).addTo(map);
+
+  radar.map = map;
+  if (window.ResizeObserver) new ResizeObserver(() => map.invalidateSize()).observe($('#radarMap'));
+  return true;
+}
+
+function radarLayer(i) {
+  if (!radar.layers.has(i)) {
+    const f = radar.frames[i];
+    // 512px tiles at zoomOffset -1 -> fewer requests; RainViewer serves tile zoom <= 7 (map zoom 8)
+    const layer = L.tileLayer(`${radar.host}${f.path}/512/{z}/{x}/{y}/2/1_1.png`, {
+      tileSize: 512, zoomOffset: -1, maxNativeZoom: 8, maxZoom: CONFIG.radar.maxZoom,
+      opacity: 0, pane: 'radar',
+    });
+    layer.addTo(radar.map);
+    radar.layers.set(i, layer);
+  }
+  return radar.layers.get(i);
+}
+
+function showFrame(i) {
+  if (!radar.frames.length) return;
+  const prev = radar.layers.get(radar.idx);
+  const next = radarLayer(i);
+  if (prev && prev !== next) prev.setOpacity(0);
+  next.setOpacity(CONFIG.radar.opacity);
+  radar.idx = i;
+  if (radar.playing) radarLayer((i + 1) % radar.frames.length); // preload the next frame
+  const ts = radar.frames[i].time * 1000;
+  $('#radarTime').textContent = fmtClock.format(new Date(ts)) + ' Uhr';
+  const mins = Math.max(0, Math.round((Date.now() - ts) / 60000));
+  $('#radarAgo').textContent = mins < 1 ? 'gerade eben' : `vor ${mins} Min.`;
+  [...$('#radarTicks').children].forEach((el, k) => {
+    el.className = k === i ? 'on' : k < i ? 'past' : '';
+  });
+}
+
+function stepRadar() {
+  const last = radar.frames.length - 1;
+  const next = radar.idx >= last ? 0 : radar.idx + 1;
+  showFrame(next);
+  radar.timer = setTimeout(stepRadar, next === last ? CONFIG.radar.lastFramePauseMs : CONFIG.radar.frameMs);
+}
+
+function setPlaying(on) {
+  radar.playing = on;
+  clearTimeout(radar.timer);
+  const btn = $('#radarPlay');
+  btn.setAttribute('aria-pressed', String(on));
+  btn.setAttribute('aria-label', on ? 'Pausieren' : 'Abspielen');
+  setIcon(btn.querySelector('svg'), on ? 'ic-pause' : 'ic-play');
+  if (on) {
+    if (radar.idx >= radar.frames.length - 1) {
+      showFrame(0); // restart from the oldest frame
+      radar.timer = setTimeout(stepRadar, CONFIG.radar.frameMs);
+    } else {
+      stepRadar();
+    }
+  }
+}
+
+async function loadRadar() {
+  if (!initMap()) throw new Error('Leaflet nicht verfügbar');
+  const data = await getJSON(API.radar);
+  const frames = data?.radar?.past || [];
+  if (!data?.host || !frames.length) throw new Error('Keine Radardaten');
+  setPlaying(false);
+  radar.layers.forEach((l) => radar.map.removeLayer(l));
+  radar.layers.clear();
+  radar.host = data.host;
+  radar.frames = frames;
+  radar.idx = -1;
+  const ticks = $('#radarTicks');
+  ticks.replaceChildren(...frames.map(() => document.createElement('span')));
+  showFrame(frames.length - 1);
+  $('#radarPlay').disabled = false;
+  showMsg($('#radarMsg'), '');
+}
+
+/* =====================================================================
+   APP FLOW
+   ===================================================================== */
+function updateClock() {
+  const now = new Date();
+  $('#datetime').textContent = fmtHeaderDate.format(now) + ' · ' + fmtClock.format(now) + ' Uhr';
+}
+
+async function refreshAll() {
+  if (state.loading) return;
+  state.loading = true;
+  const app = $('#app');
+  app.classList.add('is-loading');
+  app.setAttribute('aria-busy', 'true');
+
+  const city = state.city;
+  const [fc, air, rad] = await Promise.allSettled([loadForecast(), loadAir(), loadRadar()]);
+  if (city !== state.city) {        // city changed while loading: start over for the new one
+    state.loading = false;
+    refreshAll();
+    return;
+  }
+
+  if (fc.status === 'fulfilled') {
+    const f = fc.value.data;
+    const i0 = currentHourIndex(f);
+    state.today = String(f.current.time || '').slice(0, 10);
+    renderCurrent(f, i0);
+    renderHourly(f, i0);
+    state.week = buildWeek(f);
+    drawWeek();
+    renderWeekTable(state.week);
+    $('#modelName').textContent = fc.value.model;
+    showMsg($('#forecastMsg'), '');
+  } else {
+    console.error(fc.reason);
+    showMsg($('#forecastMsg'), 'Wetterdaten konnten nicht geladen werden. Bitte oben rechts auf Aktualisieren tippen.');
+    if (!state.week) $('#nowDesc').textContent = 'Keine Daten';
+  }
+
+  if (air.status === 'fulfilled') {
+    try { renderDust(air.value); } catch (e) {
+      console.error(e);
+      $('#dustBody').hidden = true;
+      showMsg($('#dustMsg'), 'Derzeit keine Feinstaubwerte verfügbar.');
+    }
+    renderPollen(air.value, state.today);
+  } else {
+    console.error(air.reason);
+    $('#dustBody').hidden = true;
+    showMsg($('#dustMsg'), 'Feinstaubwerte konnten nicht geladen werden.');
+    $('#pollenList').replaceChildren();
+    showMsg($('#pollenMsg'), 'Pollenflugdaten konnten nicht geladen werden.');
+  }
+
+  if (rad.status === 'rejected') {
+    console.error(rad.reason);
+    if (window.L) showMsg($('#radarMsg'), 'Radardaten konnten nicht geladen werden.');
+  }
+
+  $('#updated').textContent = 'Aktualisiert um ' + fmtClock.format(new Date()) + ' Uhr';
+  app.classList.remove('is-loading');
+  app.setAttribute('aria-busy', 'false');
+  state.loading = false;
+}
+
+function renderCityName() {
+  const c = state.city;
+  const h1 = $('#city');
+  h1.textContent = c.name;
+  h1.classList.toggle('is-long', c.name.length > 13);
+  document.title = 'Wetter ' + c.name;
+  $('#citySelect').value = c.name;
+  $('#radarMap').setAttribute('aria-label', 'Regenradar-Karte rund um ' + c.name);
+}
+
+function setCity(name) {
+  const c = CITIES.find((x) => x.name === name);
+  if (!c || c === state.city) return;
+  state.city = c;
+  try { localStorage.setItem(CONFIG.storageKey, c.name); } catch (e) { /* storage unavailable */ }
+  renderCityName();
+  if (radar.map) {
+    radar.map.setView([c.lat, c.lon], CONFIG.radar.zoom);
+    radar.cityMarker.setLatLng([c.lat, c.lon]);
+  }
+  state.selDay = 0;
+  refreshAll();
+}
+
+function init() {
+  const select = $('#citySelect');
+  CITIES.forEach((c) => select.add(new Option(c.name, c.name)));
+  select.addEventListener('change', () => setCity(select.value));
+  renderCityName();
+  updateClock();
+  setInterval(updateClock, 30000);
+  $('#refreshBtn').addEventListener('click', refreshAll);
+  $('#radarPlay').addEventListener('click', () => setPlaying(!radar.playing));
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(drawWeek, 150);
+  });
+  refreshAll();
+}
+
+init();
+</script>
+</body>
+</html>
